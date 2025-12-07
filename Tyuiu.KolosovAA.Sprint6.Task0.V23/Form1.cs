@@ -1,8 +1,8 @@
 namespace Tyuiu.KolosovAA.Sprint6.Task0.V23
 {
-    public partial class FormMain : Form
+    public partial class Form1 : Form
     {
-        public FormMain()
+        public Form1()
         {
             InitializeComponent();
         }

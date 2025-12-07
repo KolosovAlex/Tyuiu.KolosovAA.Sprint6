@@ -9,7 +9,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.KolosovAA.Sprint6.Tas
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.KolosovAA.Sprint6.Task0.V23.Test", "Tyuiu.KolosovAA.Sprint6.Task0.V23.Test\Tyuiu.KolosovAA.Sprint6.Task0.V23.Test.csproj", "{2868F616-95E4-4EB1-B9FC-14049A0C163E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.KolosovAA.Sprint6.Task0.V23", "Tyuiu.KolosovAA.Sprint6.Task0.V23\Tyuiu.KolosovAA.Sprint6.Task0.V23.csproj", "{6CD58B6E-50E3-4299-A02D-A36FC81EFCC3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.KolosovAA.Sprint6.Task0.V23", "Tyuiu.KolosovAA.Sprint6.Task0.V23\Tyuiu.KolosovAA.Sprint6.Task0.V23.csproj", "{15278760-49CA-4A3B-87BD-C305B4F5927A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -25,10 +25,10 @@ Global
 		{2868F616-95E4-4EB1-B9FC-14049A0C163E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2868F616-95E4-4EB1-B9FC-14049A0C163E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2868F616-95E4-4EB1-B9FC-14049A0C163E}.Release|Any CPU.Build.0 = Release|Any CPU
-		{6CD58B6E-50E3-4299-A02D-A36FC81EFCC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{6CD58B6E-50E3-4299-A02D-A36FC81EFCC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{6CD58B6E-50E3-4299-A02D-A36FC81EFCC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{6CD58B6E-50E3-4299-A02D-A36FC81EFCC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15278760-49CA-4A3B-87BD-C305B4F5927A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15278760-49CA-4A3B-87BD-C305B4F5927A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15278760-49CA-4A3B-87BD-C305B4F5927A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15278760-49CA-4A3B-87BD-C305B4F5927A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -36,7 +36,7 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{06E1BFD7-B55F-46C6-B375-85023EE0DA37} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
 		{2868F616-95E4-4EB1-B9FC-14049A0C163E} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
-		{6CD58B6E-50E3-4299-A02D-A36FC81EFCC3} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{15278760-49CA-4A3B-87BD-C305B4F5927A} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {F78C14F6-37DC-4904-9309-A74893DE357D}

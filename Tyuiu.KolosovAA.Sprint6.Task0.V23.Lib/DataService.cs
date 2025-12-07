@@ -1,13 +1,21 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint6;
-namespace Tyuiu.KolosovAA.Sprint6.Task0.V23.Lib
+﻿using System;
+
+namespace DataService
 {
-    public class DataSerivce : ISprint6Task0V23
+    public class MathCalculator
     {
-        public double Calculate(int x)
+        public static double CalculateExpression(double x)
         {
-            double ans = 0.872;
-            ans = Math.Round(Math.Log((x + 1) - Math.Log(x + 2)), 3);
-            return ans;
+            if (x <= -1 || x <= -2)
+                throw new ArgumentException("Значение x приводит к недопустимому аргументу логарифма");
+
+            return Math.Log((x + 1) / (x + 2));
+        }
+
+        public static string FormatResult(double x, int decimals = 3)
+        {
+            double result = CalculateExpression(x);
+            return Math.Round(result, decimals).ToString($"F{decimals}");
         }
     }
 }
