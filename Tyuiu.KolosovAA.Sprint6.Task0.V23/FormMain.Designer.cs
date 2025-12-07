@@ -6,7 +6,7 @@ using static System.Net.Mime.MediaTypeNames;
 namespace Tyuiu.KolosovAA.Sprint6.Task0.V23
 {
     partial class FormMain
-    {
+    { 
         /// <summary>
         ///  Required designer variable.
         /// </summary>
